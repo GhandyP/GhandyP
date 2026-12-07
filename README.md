@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ghandyp.github.io/GhandyP/"><strong>Explore the portfolio ↗</strong></a>
+  <a href="https://ghandy.dev"><strong>Explore the portfolio ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/GhandyP">GitHub</a>
   &nbsp; · &nbsp;
@@ -82,9 +82,9 @@ Cloud architecture, Linux hardening, applied machine learning, transformer-based
 
 This repository contains the static portfolio: **HTML, CSS, and vanilla JavaScript** for GitHub Pages. The implementation details are secondary to the professional profile above.
 
-[Portfolio page](https://ghandyp.github.io/GhandyP/) · [Page structure](index.html) · [Styles](style.css) · [Interactions](script.js) · [Deployment workflow](.github/workflows/deploy.yml)
+[Canonical portfolio (ghandy.dev)](https://ghandy.dev) · [Page structure](index.html) · [Styles](style.css) · [Interactions](script.js) · [Deployment workflow](.github/workflows/deploy.yml)
 
 <p align="center">
   <strong>Let’s talk systems.</strong><br>
-  Connect on <a href="https://linkedin.com/in/martin-prieto-564253a9">LinkedIn</a> or explore public work on <a href="https://github.com/GhandyP">GitHub</a>.
+  Explore <a href="https://ghandy.dev">ghandy.dev</a>, connect on <a href="https://linkedin.com/in/martin-prieto-564253a9">LinkedIn</a>, or browse public work on <a href="https://github.com/GhandyP">GitHub</a>.
 </p>
